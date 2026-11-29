@@ -65,7 +65,7 @@ flowchart TD
 
 ## 5. Semantic Diff Review (`deterministic_static`)
 
-**Summary:** Baseline structural snapshot verified across 9 module(s).
+**Summary:** Evaluated 1 modified file(s) across root using deterministic static AST boundary analysis.
 
 - **Coupling Regression Detected:** `False`
-- **Impacted Layers:** `src/cleanroom_architect`, `tests`
+- **Impacted Layers:** `root`

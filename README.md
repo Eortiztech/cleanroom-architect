@@ -1,5 +1,8 @@
 # cleanroom-architect
 
+[![CI](https://github.com/Eortiztech/cleanroom-architect/actions/workflows/ci.yml/badge.svg)](https://github.com/Eortiztech/cleanroom-architect/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **`cleanroom-architect` is a local-first Git pre-commit gate and static/semantic code auditor for C17/C23, Swift 6.2, and Python repositories that blocks architectural drift, unauthorized dependencies, and PII/secret leaks while keeping `ARCHITECTURE.md` and `THIRD_PARTY_NOTICES.md` synchronized via air-gapped Ollama inference.**
 
 **Author:** Eric Luis Ortiz ([LinkedIn](https://www.linkedin.com/in/eortiztech/)) · **License:** MIT

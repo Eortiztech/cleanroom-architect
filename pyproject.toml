@@ -1,0 +1,55 @@
+# Author: Eric Luis Ortiz (https://www.linkedin.com/in/eortiztech/)
+# SPDX-License-Identifier: MIT
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cleanroom-architect"
+version = "1.0.0"
+description = "Local-first static & semantic code auditor, PII scrubber, and automated ARCHITECTURE.md generator."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Eric Luis Ortiz" }
+]
+dependencies = [
+  "pydantic>=2.7,<3.0",
+]
+
+[project.urls]
+Author = "https://www.linkedin.com/in/eortiztech/"
+Repository = "https://github.com/Eortiztech/cleanroom-architect"
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.10",
+  "pytest>=8.0",
+]
+
+[project.scripts]
+cleanroom-architect = "cleanroom_architect.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.cleanroom_architect]
+spdx_license = "MIT"
+allowed_dependencies = ["pydantic"]
+enforce_corec_zero_apple_imports = true
+enforce_corec_zero_heap_alloc = true
+enforce_swift_layer_direction = true
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"

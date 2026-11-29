@@ -1,0 +1,9 @@
+# .cleanroomignore.example — Untracked local blocklist template
+# Copy to `.cleanroomignore` (gitignored) to enforce custom case-insensitive
+# organization, client, codename, or internal hostname redaction rules.
+#
+# Lines starting with `#` are comments. Prefix with `re:` for custom regexes.
+
+Example Former Corp
+Project Codename Atlas
+re:\binternal-lab-[0-9]+\b
